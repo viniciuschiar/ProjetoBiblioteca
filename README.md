@@ -21,9 +21,6 @@ Sistema de biblioteca em Python, com programação orientada a objetos, emprést
 - `emprestimo.py`: classe Emprestimo, relacionando usuário e livro, datas e status.
 - `biblioteca.py`: classe Biblioteca, que gerencia os cadastros, o histórico e as operações.
 - `main.py`: menu, entradas, exibição de resultados e tratamento de exceções.
-- `registro_testes.txt`: saída real do terminal durante a execução dos seis cenários e verificações adicionais.
-- `ENTREGA_GITHUB.md`: orientações para publicação e entrega.
-- `.git`: repositório local com master, sprint-3 e commits de desenvolvimento.
 
 Os dados são mantidos na memória durante a execução, sem banco de dados ou arquivos JSON. Ao encerrar o programa os cadastros e empréstimos são descartados, conforme o escopo da atividade.
 
